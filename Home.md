@@ -8,4 +8,4 @@ This project is all about:
 **Creating a reliable network using minimum no of paths.**
 **We will be using mainly dijkstra's algorithm and many other such algos in the future.**
 
-**If you are interested then you can see my project at **
+**If you are interested then you can see my project **
